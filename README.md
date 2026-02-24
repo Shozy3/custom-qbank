@@ -18,6 +18,7 @@ A native macOS spaced-repetition flashcard and exam-simulation app built with **
 - [Key Design Decisions](#key-design-decisions)
 - [Known Limitations](#known-limitations)
 - [Contributing](#contributing)
+- [Changelog](#changelog)
 
 ---
 
@@ -161,9 +162,17 @@ Views  ──────►  AppState (@MainActor ObservableObject)
 ## Project Structure
 
 ```
-qbank_swift/
+custom-qbank/
 ├── README.md
-├── AI_Question_JSON_Generation_Spec.md   # JSON import format specification
+├── CHANGELOG.md                          # Version history and bug-fix log
+├── .gitignore
+├── docs/
+│   ├── AI_Question_JSON_Generation_Spec.md   # JSON import format specification
+│   └── QBank_SRS_And_Recreation_Guide.md     # Original SRS design document
+├── samples/
+│   ├── qbank_cards_generated.json        # Example generated card import
+│   ├── qbank_import_latex.json           # Example LaTeX-heavy import
+│   └── qbank_lec18_asymmetric.json       # Example lecture-based import
 ├── QBank/
 │   ├── project.yml                       # XcodeGen project definition
 │   ├── QBank/                            # Application source
@@ -370,7 +379,7 @@ All data is local-first by design. The app sandbox entitlement `com.apple.securi
 Cram sessions do not affect FSRS scheduling. This lets you "drill" a topic before an exam without corrupting the long-term memory model for those cards.
 
 ### Import Format
-Questions can be bulk-imported via a JSON file. See `AI_Question_JSON_Generation_Spec.md` at the repo root for the full schema — it is designed to be LLM-friendly so you can generate question banks with GPT/Claude and import them directly.
+Questions can be bulk-imported via a JSON file. See [`docs/AI_Question_JSON_Generation_Spec.md`](docs/AI_Question_JSON_Generation_Spec.md) for the full schema — it is designed to be LLM-friendly so you can generate question banks with GPT/Claude and import them directly. Ready-to-use example imports live in the [`samples/`](samples/) directory.
 
 ---
 
@@ -386,14 +395,26 @@ Questions can be bulk-imported via a JSON file. See `AI_Question_JSON_Generation
 
 ## Contributing
 
-1. Fork the repository and create a feature branch
-2. Run the full test suite before opening a PR: `xcodebuild -project QBank.xcodeproj -scheme QBank -destination 'platform=macOS,arch=arm64' test`
+1. Fork the repository and create a feature branch off `main`
+2. Run the full test suite before opening a PR:
+   ```bash
+   xcodebuild -project QBank/QBank.xcodeproj -scheme QBank -destination 'platform=macOS,arch=arm64' test
+   ```
 3. All new database behaviour must be covered by a `RepositoryTests` test using the in-memory database
 4. Keep FSRS logic isolated in `FSRSService.swift` — it must remain a pure function with no I/O
 5. Follow the existing naming conventions: repositories are `struct`s ending in `Repository`, views are `struct`s ending in `View`
+6. No `try!`, `as!`, or `!` force-unwraps in production code — use `guard let` or `throws`
+7. Use the [pull request template](.github/PULL_REQUEST_TEMPLATE.md) when opening a PR
+8. Document notable changes in [CHANGELOG.md](CHANGELOG.md) under `[Unreleased]`
 
 ---
 
 ## License
 
 This project is private. All rights reserved.
+
+---
+
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for a full history of changes, bug fixes, and new features.

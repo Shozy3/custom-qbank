@@ -1,10 +1,16 @@
-# Xcode
-*.xcuserstate
+# ============================================================
+#  QBank — .gitignore
+# ============================================================
+
+# ---- Xcode ----
+# User-specific preferences and UI state — never commit
 xcuserdata/
+*.xcuserstate
 *.xcscmblueprint
 *.xccheckout
-DerivedData/
 *.moved-aside
+
+# Old-style per-user project settings
 *.pbxuser
 !default.pbxuser
 *.mode1v3
@@ -14,42 +20,53 @@ DerivedData/
 *.perspectivev3
 !default.perspectivev3
 
-# Swift Package Manager
+# ---- Swift Package Manager ----
+# Build artefacts
 .build/
 .swiftpm/
-*.resolved
-# Keep Package.resolved for reproducible builds if present
-!QBank.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved
 
-# macOS
-.DS_Store
-.AppleDouble
-.LSOverride
-._*
-.Spotlight-V100
-.Trashes
+# Package.resolved is tracked so dependency versions are reproducible.
+# To force a re-resolve, delete this file and run:
+#   xcodebuild -resolvePackageDependencies -project QBank/QBank.xcodeproj -scheme QBank
 
-# User-specific Xcode settings
-QBank/QBank.xcodeproj/xcuserdata/
-QBank/QBank.xcodeproj/project.xcworkspace/xcuserdata/
-
-# Build outputs
+# ---- Build outputs ----
+DerivedData/
 build/
 *.o
 *.d
 *.hmap
 *.ipa
-*.dSYM.zip
 *.dSYM
+*.dSYM.zip
 
-# Instruments
+# ---- Instruments / Playgrounds ----
 *.trace
-
-# Playgrounds
 timeline.xctimeline
 playground.xcworkspace
 
-# CocoaPods / Carthage (not used, but guard anyway)
+# ---- macOS filesystem noise ----
+.DS_Store
+**/.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.TemporaryItems
+
+# ---- Editors ----
+.idea/
+*.swp
+*.swo
+*~
+.vscode/
+
+# ---- CocoaPods / Carthage (not used, but guard anyway) ----
 Pods/
-Carthage/
+Carthage/Build/
 Cartfile.resolved
+
+# ---- User data — local question imports (never committed) ----
+qbank_*.json
+samples/
