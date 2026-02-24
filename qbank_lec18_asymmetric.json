@@ -1,0 +1,331 @@
+{
+  "questions": [
+    {
+      "question_text": "What is the primary purpose of the Diffie-Hellman algorithm?",
+      "correct_answer": "Exchanging a shared secret key without transmitting it directly",
+      "options": [
+        "Encrypting bulk data with a symmetric cipher",
+        "Exchanging a shared secret key without transmitting it directly",
+        "Creating RSA public/private key pairs",
+        "Signing digital messages"
+      ],
+      "question_type": "multiple_choice",
+      "kind": "memory",
+      "explanation": "Diffie-Hellman is a key exchange protocol, not an encryption algorithm. Both parties contribute to computing a shared secret that can then be used with a symmetric cipher.",
+      "class_name": "ECE 422",
+      "chapter": "Asymmetric Encryption",
+      "source": "Lecture 18",
+      "tags": ["diffie-hellman", "key-exchange", "basics"],
+      "estimated_minutes": 1
+    },
+    {
+      "question_text": "In asymmetric encryption, which key does Alice use to send an encrypted message to Bob?",
+      "correct_answer": "Bob's public key",
+      "options": [
+        "Alice's private key",
+        "Alice's public key",
+        "Bob's private key",
+        "Bob's public key"
+      ],
+      "question_type": "multiple_choice",
+      "kind": "memory",
+      "explanation": "Alice encrypts with Bob's public key so that only Bob (who holds the matching private key) can decrypt it.",
+      "class_name": "ECE 422",
+      "chapter": "Asymmetric Encryption",
+      "source": "Lecture 18",
+      "tags": ["asymmetric", "public-key", "encryption"],
+      "estimated_minutes": 1
+    },
+    {
+      "question_text": "In a digital signature scheme, which key does Alice use to sign a message?",
+      "correct_answer": "Alice's own private key",
+      "options": [
+        "Bob's public key",
+        "Bob's private key",
+        "Alice's own public key",
+        "Alice's own private key"
+      ],
+      "question_type": "multiple_choice",
+      "kind": "memory",
+      "explanation": "Alice signs with her private key; anyone can verify with Alice's public key. This is the reverse of encryption — the private key closes the envelope, the public key opens it.",
+      "class_name": "ECE 422",
+      "chapter": "Asymmetric Encryption",
+      "source": "Lecture 18",
+      "tags": ["digital-signature", "private-key"],
+      "estimated_minutes": 1
+    },
+    {
+      "question_text": "What mathematical hardness assumption underpins RSA security?",
+      "correct_answer": "Factoring large numbers into prime factors",
+      "options": [
+        "Solving discrete logarithms",
+        "Factoring large numbers into prime factors",
+        "Finding primitive roots modulo p",
+        "Inverting one-way hash functions"
+      ],
+      "question_type": "multiple_choice",
+      "kind": "memory",
+      "explanation": "RSA relies on the fact that computing $n = p \\cdot q$ is easy, but recovering $p$ and $q$ from $n$ alone is computationally infeasible for large values.",
+      "class_name": "ECE 422",
+      "chapter": "Asymmetric Encryption",
+      "source": "Lecture 18",
+      "tags": ["rsa", "prime-factorization", "security"],
+      "estimated_minutes": 1
+    },
+    {
+      "question_text": "In Diffie-Hellman key exchange, what information is publicly visible to Eve?",
+      "correct_answer": "Public parameters p and g, and the public integers A and B",
+      "options": [
+        "Secret integers a and b",
+        "The shared secret key K",
+        "Public parameters p and g, and the public integers A and B",
+        "Only the prime number p"
+      ],
+      "question_type": "multiple_choice",
+      "kind": "memory",
+      "explanation": "Eve sees everything sent over the channel: the agreed prime $p$, generator $g$, and the computed public integers $A = g^a \\bmod p$ and $B = g^b \\bmod p$. The secret integers $a$ and $b$ are never transmitted.",
+      "class_name": "ECE 422",
+      "chapter": "Asymmetric Encryption",
+      "source": "Lecture 18",
+      "tags": ["diffie-hellman", "eavesdrop", "dlp"],
+      "estimated_minutes": 1
+    },
+    {
+      "question_text": "Which property must the integer $g$ satisfy to be used in Diffie-Hellman?",
+      "correct_answer": "g must be a primitive root of p",
+      "options": [
+        "g must be larger than p",
+        "g must itself be a prime number",
+        "g must be a primitive root of p",
+        "g must equal 2"
+      ],
+      "question_type": "multiple_choice",
+      "kind": "memory",
+      "explanation": "Being a primitive root of $p$ guarantees that successive powers of $g$ produce all coprimes of $p$ uniformly, which is what makes discrete log solutions equally likely and hard to invert.",
+      "class_name": "ECE 422",
+      "chapter": "Asymmetric Encryption",
+      "source": "Lecture 18",
+      "tags": ["diffie-hellman", "primitive-root", "dlp"],
+      "estimated_minutes": 1
+    },
+    {
+      "question_text": "Which pair of values forms the RSA public key?",
+      "correct_answer": "(e, n)",
+      "options": [
+        "(d, n)",
+        "(p, q)",
+        "(e, n)",
+        "(e, d)"
+      ],
+      "question_type": "multiple_choice",
+      "kind": "memory",
+      "explanation": "The RSA public key is $(e,\\, n)$. The private key is $(d,\\, n)$. The values $p$, $q$, and $\\phi(n)$ are kept secret.",
+      "class_name": "ECE 422",
+      "chapter": "Asymmetric Encryption",
+      "source": "Lecture 18",
+      "tags": ["rsa", "public-key", "key-setup"],
+      "estimated_minutes": 1
+    },
+    {
+      "question_text": "For RSA with $p = 11$ and $q = 3$, what is $\\phi(n)$?",
+      "correct_answer": "20",
+      "options": ["33", "30", "20", "12"],
+      "question_type": "multiple_choice",
+      "kind": "memory",
+      "explanation": "$\\phi(n) = (p-1)(q-1) = (11-1)(3-1) = 10 \\times 2 = 20$. The product $n = 33$ is public; $\\phi(n) = 20$ is kept secret.",
+      "class_name": "ECE 422",
+      "chapter": "Asymmetric Encryption",
+      "source": "Lecture 18",
+      "tags": ["rsa", "phi", "euler-totient"],
+      "estimated_minutes": 1
+    },
+    {
+      "question_text": "Which statement correctly describes symmetric encryption compared to RSA?",
+      "correct_answer": "It uses the same secret key for both encryption and decryption",
+      "options": [
+        "It uses a public/private key pair",
+        "It is generally slower due to key pair operations",
+        "It uses the same secret key for both encryption and decryption",
+        "It is based on prime factorization"
+      ],
+      "question_type": "multiple_choice",
+      "kind": "memory",
+      "explanation": "Symmetric encryption uses one shared secret key, making it fast and simple. RSA is asymmetric and uses a key pair, which is computationally heavier.",
+      "class_name": "ECE 422",
+      "chapter": "Asymmetric Encryption",
+      "source": "Lecture 18",
+      "tags": ["symmetric", "asymmetric", "comparison"],
+      "estimated_minutes": 1
+    },
+    {
+      "question_text": "Define the Discrete Logarithm Problem (DLP) as it applies to Diffie-Hellman.",
+      "correct_answer": "Given g^a mod p = A, find the exponent a; this is hard because any exponent yields a uniformly distributed result, so there are no structural clues to guide the search.",
+      "question_type": "short_answer",
+      "kind": "memory",
+      "explanation": "The DLP is what protects DH: even knowing $g$, $p$, and the public integer $A = g^a \\bmod p$, an attacker cannot efficiently recover the secret exponent $a$.",
+      "class_name": "ECE 422",
+      "chapter": "Asymmetric Encryption",
+      "source": "Lecture 18",
+      "tags": ["dlp", "diffie-hellman", "foundations"],
+      "estimated_minutes": 2
+    },
+    {
+      "question_text": "What does Euler's totient function $\\phi(n)$ count, and what is its value for $n = p \\cdot q$ (distinct primes)?",
+      "correct_answer": "phi(n) counts integers less than n that are coprime to n; for n = pq it equals (p-1)(q-1).",
+      "question_type": "short_answer",
+      "kind": "memory",
+      "explanation": "$\\phi(6) = 2$ (only 1 and 5 are coprime to 6). For RSA, the shortcut $\\phi(pq) = (p-1)(q-1)$ is used because $p$ and $q$ are distinct primes.",
+      "class_name": "ECE 422",
+      "chapter": "Asymmetric Encryption",
+      "source": "Lecture 18",
+      "tags": ["euler-totient", "phi", "rsa"],
+      "estimated_minutes": 2
+    },
+    {
+      "question_text": "What two conditions must the RSA public exponent $e$ satisfy with respect to $\\phi(n)$?",
+      "correct_answer": "1 < e < phi(n), and gcd(e, phi(n)) = 1 (e must be coprime to phi(n)).",
+      "question_type": "short_answer",
+      "kind": "memory",
+      "explanation": "These conditions ensure a unique modular inverse $d$ exists such that $e \\cdot d \\equiv 1 \\pmod{\\phi(n)}$, which is required for decryption to recover the original message.",
+      "class_name": "ECE 422",
+      "chapter": "Asymmetric Encryption",
+      "source": "Lecture 18",
+      "tags": ["rsa", "key-setup", "exponent-e"],
+      "estimated_minutes": 2
+    },
+    {
+      "question_text": "Why can Eve not compute the Diffie-Hellman shared secret $K$ even though she sees $p$, $g$, $A$, and $B$?",
+      "correct_answer": "She would need to solve the Discrete Logarithm Problem to recover a from A or b from B, which is computationally infeasible for large p.",
+      "question_type": "short_answer",
+      "kind": "memory",
+      "explanation": "Without $a$ or $b$, Eve cannot compute $K = g^{ab} \\bmod p$. Recovering $a$ from $g^a \\bmod p$ is the DLP — hard because solutions are uniformly distributed.",
+      "class_name": "ECE 422",
+      "chapter": "Asymmetric Encryption",
+      "source": "Lecture 18",
+      "tags": ["diffie-hellman", "dlp", "security"],
+      "estimated_minutes": 2
+    },
+    {
+      "question_text": "Why is RSA with a 2048-bit key resistant to brute-force prime factorization?",
+      "correct_answer": "Breaking it requires checking roughly 2^1024 candidate prime factors; the search space grows exponentially with key size, making brute force practically impossible.",
+      "question_type": "short_answer",
+      "kind": "memory",
+      "explanation": "$2^{1024}$ is astronomically larger than the estimated number of atoms in the observable universe ($\\approx 10^{80}$). Even with all computing power on Earth it would take longer than the age of the universe.",
+      "class_name": "ECE 422",
+      "chapter": "Asymmetric Encryption",
+      "source": "Lecture 18",
+      "tags": ["rsa", "key-size", "brute-force", "security"],
+      "estimated_minutes": 2
+    },
+    {
+      "question_text": "In Diffie-Hellman, Alice's public integer is computed as $A = g^a \\bmod$ ________. Fill in the blank.",
+      "correct_answer": "p",
+      "question_type": "cloze",
+      "kind": "memory",
+      "explanation": "All DH arithmetic is done modulo the agreed prime $p$. Likewise Bob computes $B = g^b \\bmod p$, and the shared key is $K = g^{ab} \\bmod p$.",
+      "class_name": "ECE 422",
+      "chapter": "Asymmetric Encryption",
+      "source": "Lecture 18",
+      "tags": ["diffie-hellman", "modular-arithmetic"],
+      "estimated_minutes": 1
+    },
+    {
+      "question_text": "In RSA, Alice encrypts plaintext $m$ using the public key $(e,\\, n)$ as $c = m^e \\bmod n$. Bob decrypts with: $m = c^{\\text{________}} \\bmod n$. Fill in the blank.",
+      "correct_answer": "d",
+      "question_type": "cloze",
+      "kind": "memory",
+      "explanation": "The private exponent $d$ is the modular inverse of $e$ with respect to $\\phi(n)$. Applying it reverses the encryption: $(m^e)^d \\bmod n = m$.",
+      "class_name": "ECE 422",
+      "chapter": "Asymmetric Encryption",
+      "source": "Lecture 18",
+      "tags": ["rsa", "decryption", "private-key"],
+      "estimated_minutes": 1
+    },
+    {
+      "question_text": "In RSA key setup, the relationship between public exponent $e$ and private exponent $d$ must satisfy: $e \\cdot d \\bmod \\phi(n) =$ ________. Fill in the blank.",
+      "correct_answer": "1",
+      "question_type": "cloze",
+      "kind": "memory",
+      "explanation": "$d$ is the modular multiplicative inverse of $e \\bmod \\phi(n)$. The identity $e \\cdot d \\equiv 1 \\pmod{\\phi(n)}$ is what makes RSA encryption and decryption inverse operations.",
+      "class_name": "ECE 422",
+      "chapter": "Asymmetric Encryption",
+      "source": "Lecture 18",
+      "tags": ["rsa", "modular-inverse", "key-setup"],
+      "estimated_minutes": 1
+    },
+    {
+      "question_text": "Euler's totient function $\\phi(n)$ counts integers less than $n$ that are ________ to $n$. Fill in the blank.",
+      "correct_answer": "coprime",
+      "question_type": "cloze",
+      "kind": "memory",
+      "explanation": "Two integers are coprime if their greatest common divisor is 1. For example, $\\phi(6) = 2$ because only 1 and 5 share no common factor with 6.",
+      "class_name": "ECE 422",
+      "chapter": "Asymmetric Encryption",
+      "source": "Lecture 18",
+      "tags": ["euler-totient", "coprime", "phi"],
+      "estimated_minutes": 1
+    },
+    {
+      "question_text": "Alice and Bob use Diffie-Hellman with $g = 2$, $p = 19$, Alice's secret $a = 6$, Bob's secret $b = 8$. What is the shared secret key $K$?",
+      "correct_answer": "11",
+      "question_type": "numeric",
+      "kind": "practice",
+      "explanation": "$A = 2^6 \\bmod 19 = 64 \\bmod 19 = 7$. $B = 2^8 \\bmod 19 = 256 \\bmod 19 = 9$. $K = A^b \\bmod 19 = 7^8 \\bmod 19 = 11$. Verify: $K = B^a \\bmod 19 = 9^6 \\bmod 19 = 11$. ✓",
+      "class_name": "ECE 422",
+      "chapter": "Asymmetric Encryption",
+      "source": "Lecture 18",
+      "tags": ["diffie-hellman", "calculation", "key-exchange"],
+      "estimated_minutes": 3
+    },
+    {
+      "question_text": "Using RSA with public key $(e = 3,\\, n = 33)$, encrypt plaintext $m = 2$. What is the ciphertext $c$?",
+      "correct_answer": "8",
+      "question_type": "numeric",
+      "kind": "practice",
+      "explanation": "$c = m^e \\bmod n = 2^3 \\bmod 33 = 8 \\bmod 33 = 8$.",
+      "class_name": "ECE 422",
+      "chapter": "Asymmetric Encryption",
+      "source": "Lecture 18",
+      "tags": ["rsa", "encryption", "calculation"],
+      "estimated_minutes": 2
+    },
+    {
+      "question_text": "Using RSA with private key $(d = 7,\\, n = 33)$, decrypt ciphertext $c = 8$. What is the recovered plaintext $m$?",
+      "correct_answer": "2",
+      "question_type": "numeric",
+      "kind": "practice",
+      "explanation": "$m = c^d \\bmod n = 8^7 \\bmod 33$. Stepwise: $8^2 = 64 \\bmod 33 = 31$, $8^4 = 31^2 = 961 \\bmod 33 = 4$, $8^7 = 4 \\cdot 31 \\cdot 8 \\bmod 33 = 992 \\bmod 33 = 2$.",
+      "class_name": "ECE 422",
+      "chapter": "Asymmetric Encryption",
+      "source": "Lecture 18",
+      "tags": ["rsa", "decryption", "calculation"],
+      "estimated_minutes": 3
+    },
+    {
+      "question_text": "Alice and Bob use Diffie-Hellman with $g = 2$, $p = 19$, $a = 6$, $b = 8$.\n\nStep 1: Compute Alice's public integer $A = g^a \\bmod p$.\nStep 2: Compute Bob's public integer $B = g^b \\bmod p$.\nStep 3: Compute the shared secret $K = B^a \\bmod p$ (Alice's perspective).\n\nShow all three results.",
+      "correct_answer": "A = 7; B = 9; K = 11",
+      "question_type": "multi_step",
+      "kind": "practice",
+      "explanation": "Step 1: $A = 2^6 \\bmod 19 = 64 \\bmod 19 = 7$. Step 2: $B = 2^8 \\bmod 19 = 256 \\bmod 19 = 9$. Step 3: $K = 9^6 \\bmod 19$: $9^2 = 81 \\bmod 19 = 5$, $9^4 = 25 \\bmod 19 = 6$, $9^6 = 6 \\cdot 5 \\bmod 19 = 11$. Bob confirms: $K = 7^8 \\bmod 19 = 11$. ✓",
+      "extra": "{\"rubric\":[\"compute A\",\"compute B\",\"compute K\"]}",
+      "class_name": "ECE 422",
+      "chapter": "Asymmetric Encryption",
+      "source": "Lecture 18",
+      "tags": ["diffie-hellman", "multi-step", "calculation"],
+      "estimated_minutes": 5
+    },
+    {
+      "question_text": "For RSA with $p = 11$ and $q = 3$, perform the full key setup:\n\nStep 1: Compute $n = p \\cdot q$.\nStep 2: Compute $\\phi(n) = (p-1)(q-1)$.\nStep 3: Given $e = 3$, verify it is a valid public exponent (check both conditions).\nStep 4: Find private exponent $d$ such that $e \\cdot d \\equiv 1 \\pmod{\\phi(n)}$.",
+      "correct_answer": "n = 33; phi(n) = 20; e = 3 is valid (1 < 3 < 20 and gcd(3, 20) = 1); d = 7",
+      "question_type": "multi_step",
+      "kind": "practice",
+      "explanation": "$n = 11 \\times 3 = 33$. $\\phi(n) = 10 \\times 2 = 20$. $e = 3$: $1 < 3 < 20$ ✓ and $\\gcd(3, 20) = 1$ ✓. For $d$: $3d \\equiv 1 \\pmod{20}$ → $d = 7$ because $3 \\times 7 = 21 = 20 + 1 \\equiv 1$. ✓",
+      "extra": "{\"rubric\":[\"compute n\",\"compute phi\",\"verify e\",\"find d\"]}",
+      "class_name": "ECE 422",
+      "chapter": "Asymmetric Encryption",
+      "source": "Lecture 18",
+      "tags": ["rsa", "key-setup", "multi-step"],
+      "estimated_minutes": 5
+    }
+  ]
+}

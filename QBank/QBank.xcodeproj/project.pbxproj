@@ -1,0 +1,851 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0156CCEA65BBF4D34B1B6531 /* AddQuestionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD989FA61F9609A22A6E9038 /* AddQuestionView.swift */; };
+		027330545EA2A815A45E881D /* ReviewLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E92E15CD370F271B765BEC0 /* ReviewLog.swift */; };
+		12342A3D129ADA40B17E4A9C /* ClassHealthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27FD01D14368428EB7BDBC4C /* ClassHealthView.swift */; };
+		1A05D567AF27A7ABE49C8E0E /* FSRSServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86005896053C989B5C1DC827 /* FSRSServiceTests.swift */; };
+		1BE0F02D58BE5DD4F73F887E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CCDA7CD2E6AE5EAEE2D96B54 /* Assets.xcassets */; };
+		1CC5D9F9B3595DF86FB5AB22 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4414F86D0233B57D642216A4 /* NotificationService.swift */; };
+		2B576CD55C80D22D221982C1 /* ExamSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F792799133560F7CFB2D0F2 /* ExamSessionView.swift */; };
+		2C1F694D6AF93A748CBE5420 /* CramView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 903F0CAEC52FF03FC5FCAB08 /* CramView.swift */; };
+		2ED47845C0DBD0384458A823 /* StudyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E31D27ACF3F9DA69953247F /* StudyView.swift */; };
+		3587279AA4916FF9E08698A8 /* ExamRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = F832A448E299F7A73F011CA0 /* ExamRepository.swift */; };
+		39F0435F91E3B08EFC5B6365 /* GRDB in Frameworks */ = {isa = PBXBuildFile; productRef = 84408017B8EE2DB3446603F4 /* GRDB */; };
+		3E169515AFF155C4C94CDAF7 /* Card.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC65CBFDDC2A15DFAF715E7B /* Card.swift */; };
+		3E7097C90A7788AE680E1DC5 /* QuestionRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7E8E4963D6EF54E9D65A639 /* QuestionRepository.swift */; };
+		428FFF941861122337A2D0B5 /* Tag.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0E962B1090A88087AEE0610 /* Tag.swift */; };
+		456E90A5EC7D5B6890A20E9D /* StudyRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 253710DA4A6360F7D8FE34FA /* StudyRepository.swift */; };
+		4A95F9F5C87E6662098C3645 /* SettingsRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD9F9DBAB5B5805D2FC3FE23 /* SettingsRepository.swift */; };
+		4AC053206053FDF2F3CC1428 /* ImportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9265802B9D19BB061E634EE8 /* ImportView.swift */; };
+		4AF019725E48E6C97FB7D409 /* EditQuestionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC5A19E01DC389159FEAA5CD /* EditQuestionView.swift */; };
+		4B1751A8F1127ED3DEA97E9C /* AnalyticsRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD13B837D9DB3D0448290B59 /* AnalyticsRepository.swift */; };
+		54431B2C3D62E1A85A6071E3 /* QuestionCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B649243E43A555ECD16E4451 /* QuestionCardView.swift */; };
+		56A8DD4C95942C8405BCFB13 /* QBCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5F024B1FA340BE2C2117D95 /* QBCard.swift */; };
+		5824BC62FA58AC3AE4F66ADC /* ExamHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03A295434C469310EC6C8099 /* ExamHistoryView.swift */; };
+		59FC8D308C9B25DFC7B2EC1F /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FAE17431F59F52CBAFD8E14 /* AppSettings.swift */; };
+		59FD259B07B1ED88DE0F0134 /* DeckManagerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42F618C7EA22B37E883EE986 /* DeckManagerView.swift */; };
+		5A3577B1F86EE3FF46CB97B3 /* CourseClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE13EEF6F108715CE54705F4 /* CourseClass.swift */; };
+		5B6E8D8F4674F485DD050A09 /* RichTextEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19A582E956DC0E00DE318EBE /* RichTextEditor.swift */; };
+		5D858D88DDB6A171183D3521 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C4FBC23115EFAF1868A14F9 /* AppState.swift */; };
+		680ACA1995CCB6B7F4401BCE /* PracticeLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86582A0BEEA45BE719267FEB /* PracticeLog.swift */; };
+		68A4CF28906858D3C6A6C878 /* ClassRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 619D5934BD6D728A81CA0375 /* ClassRepository.swift */; };
+		6BD96CC0E2D2DB7ABB8C0A9B /* QBButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13EC32E3A83B82B6E4C57F30 /* QBButton.swift */; };
+		7AD000B77646715032DD2E59 /* FormulaSheetPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAAE500050ADD7ACA0F73E6F /* FormulaSheetPanel.swift */; };
+		86B267C765BD64867CB4684E /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0573CA2A25E774718B99F14A /* SettingsView.swift */; };
+		8890D120C4A5984D0B2EDD8A /* RichContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCCC13F231A334F5E0905711 /* RichContentView.swift */; };
+		93D5D4BC57CE9E2CFA4E4FBA /* DesignTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8460569336D3E58AA812559 /* DesignTokens.swift */; };
+		9525EFA7D18DB269597A19E5 /* FormulaSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3963CD01087DF8B74285B422 /* FormulaSheet.swift */; };
+		962783B193F740CC786994EF /* GRDB in Frameworks */ = {isa = PBXBuildFile; productRef = BC9888F083A77BD8520A1FFE /* GRDB */; };
+		99FC91A909DC05789F0DC3AD /* DeckRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = A67D686306CE4B7715A34C3C /* DeckRepository.swift */; };
+		9CB28A11CE69859C07F219D0 /* RepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A84CCB992260FB42E1B12CAA /* RepositoryTests.swift */; };
+		9E6E3BD838A02C1C79D655F3 /* FSRSService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9F55841867A9666CB5A77AC /* FSRSService.swift */; };
+		A10B0F0AE5DF77DA34D0649A /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002ABBE5B9D14EA1A0EC938D /* HomeView.swift */; };
+		A545A3C116871355CA7FD8B7 /* RatingButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 634F73C78FF1228576DE8277 /* RatingButton.swift */; };
+		A556EB85863629C181454631 /* SidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8D4088A0E37388E1B67D5B7 /* SidebarView.swift */; };
+		A5DB3AFF2D9D9471F87382B7 /* StudySessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62D892588CABFB3DA6890C34 /* StudySessionView.swift */; };
+		A69D0C6FE7DAA6B696C8543A /* Deck.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8173BD97894B6934BA0E703B /* Deck.swift */; };
+		AAF94C06E2A48D7CF82F7FE3 /* ExamSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = F34BFA8BD0AD25BBAC2E437F /* ExamSession.swift */; };
+		ACC64B465F729B46B86C6460 /* FormulaSheetRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1242AF82727ED2B6FECB074C /* FormulaSheetRepository.swift */; };
+		AFC6EB73431FD3A6FBF06DC5 /* EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1896EA213297F1DBBD202934 /* EmptyStateView.swift */; };
+		BECD640149A7E15C7DE4DC36 /* CramSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9FCA0DA59D6793188E21189 /* CramSessionView.swift */; };
+		C04D6ADFBA57A68D8BCDDC99 /* CramRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9666B20ADDBC2DC16717E7C /* CramRepository.swift */; };
+		C6142D8D21B53274CD4300E8 /* TagChip.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBE531DC83282B9278B23ED0 /* TagChip.swift */; };
+		C876EDA512F4CEBB17EBF6B1 /* StudyHeatmapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 952B50A3544EEB094FD60DC0 /* StudyHeatmapView.swift */; };
+		CC0C8094D3BF1FBDB0CCB8C0 /* ExamAnswer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFEDD407FB7C56E3FDA5E8D0 /* ExamAnswer.swift */; };
+		CF54A21345A6FED1B7A4D70D /* QBankApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 230AFEC9B9D325CBACE69A0F /* QBankApp.swift */; };
+		D55E6063F905BE9A873F113A /* ExamBuilderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D1DE312486AEAB74FFBB4BE /* ExamBuilderView.swift */; };
+		D5FD7B3DBD9362D0DF714F2F /* ImageStorageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07D9C4CA6CAFE40A92879D48 /* ImageStorageService.swift */; };
+		DE611DD41BF920245E559E81 /* AppDatabase.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3F007BE9E6CD0CF15B5DCF3 /* AppDatabase.swift */; };
+		E0DA727F844CFEB5E982E7C2 /* LaTeXSwiftUI in Frameworks */ = {isa = PBXBuildFile; productRef = 02AE884AADF287E3F50AEC1F /* LaTeXSwiftUI */; };
+		E75606520387B529C012B8C5 /* SkeletonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA3080846D06F7DF2E4E8DF3 /* SkeletonView.swift */; };
+		E90746B5E171B14C1124E394 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2C65FC4635C84A1B36895BA /* ContentView.swift */; };
+		E90D44436A5B3303CE2EDABB /* Question.swift in Sources */ = {isa = PBXBuildFile; fileRef = 400C00E38981C91B67127115 /* Question.swift */; };
+		EA79F0AB6EF0F409533C2A0F /* HealthBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2DF855D49077DB4F56372BD /* HealthBar.swift */; };
+		EC6047EFF21446B3F239EEFC /* ExamResultsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEADC624B2A1AD7366DD8AC2 /* ExamResultsView.swift */; };
+		F6492F938D7F4F10B2E9FAD0 /* ConfirmSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = E54E0A1509F26C9A3AA9C45B /* ConfirmSheet.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A908692E3AF1A625D06CAA52 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A52EF13D24FC98614CDA1340 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 253878E58D3F798EF87B7578;
+			remoteInfo = QBank;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		002ABBE5B9D14EA1A0EC938D /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		03A295434C469310EC6C8099 /* ExamHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExamHistoryView.swift; sourceTree = "<group>"; };
+		0573CA2A25E774718B99F14A /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		07D9C4CA6CAFE40A92879D48 /* ImageStorageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageStorageService.swift; sourceTree = "<group>"; };
+		1242AF82727ED2B6FECB074C /* FormulaSheetRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormulaSheetRepository.swift; sourceTree = "<group>"; };
+		13EC32E3A83B82B6E4C57F30 /* QBButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QBButton.swift; sourceTree = "<group>"; };
+		1896EA213297F1DBBD202934 /* EmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyStateView.swift; sourceTree = "<group>"; };
+		19A582E956DC0E00DE318EBE /* RichTextEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RichTextEditor.swift; sourceTree = "<group>"; };
+		1E92E15CD370F271B765BEC0 /* ReviewLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewLog.swift; sourceTree = "<group>"; };
+		1F910D3E8DBD921447801290 /* QBank.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = QBank.entitlements; sourceTree = "<group>"; };
+		1FAE17431F59F52CBAFD8E14 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		230AFEC9B9D325CBACE69A0F /* QBankApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QBankApp.swift; sourceTree = "<group>"; };
+		253710DA4A6360F7D8FE34FA /* StudyRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudyRepository.swift; sourceTree = "<group>"; };
+		27FD01D14368428EB7BDBC4C /* ClassHealthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassHealthView.swift; sourceTree = "<group>"; };
+		3963CD01087DF8B74285B422 /* FormulaSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormulaSheet.swift; sourceTree = "<group>"; };
+		3F792799133560F7CFB2D0F2 /* ExamSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExamSessionView.swift; sourceTree = "<group>"; };
+		400C00E38981C91B67127115 /* Question.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Question.swift; sourceTree = "<group>"; };
+		42F618C7EA22B37E883EE986 /* DeckManagerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeckManagerView.swift; sourceTree = "<group>"; };
+		4414F86D0233B57D642216A4 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		4D1DE312486AEAB74FFBB4BE /* ExamBuilderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExamBuilderView.swift; sourceTree = "<group>"; };
+		619D5934BD6D728A81CA0375 /* ClassRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassRepository.swift; sourceTree = "<group>"; };
+		62D892588CABFB3DA6890C34 /* StudySessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudySessionView.swift; sourceTree = "<group>"; };
+		634F73C78FF1228576DE8277 /* RatingButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RatingButton.swift; sourceTree = "<group>"; };
+		70769F9CE485DBC58B475B89 /* QBank.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = QBank.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7C4FBC23115EFAF1868A14F9 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		7E398A7190A766DFD7A63AE4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		8173BD97894B6934BA0E703B /* Deck.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Deck.swift; sourceTree = "<group>"; };
+		86005896053C989B5C1DC827 /* FSRSServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FSRSServiceTests.swift; sourceTree = "<group>"; };
+		86582A0BEEA45BE719267FEB /* PracticeLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeLog.swift; sourceTree = "<group>"; };
+		903F0CAEC52FF03FC5FCAB08 /* CramView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CramView.swift; sourceTree = "<group>"; };
+		9265802B9D19BB061E634EE8 /* ImportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportView.swift; sourceTree = "<group>"; };
+		952B50A3544EEB094FD60DC0 /* StudyHeatmapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudyHeatmapView.swift; sourceTree = "<group>"; };
+		9E31D27ACF3F9DA69953247F /* StudyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudyView.swift; sourceTree = "<group>"; };
+		A2C65FC4635C84A1B36895BA /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A67D686306CE4B7715A34C3C /* DeckRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeckRepository.swift; sourceTree = "<group>"; };
+		A84CCB992260FB42E1B12CAA /* RepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RepositoryTests.swift; sourceTree = "<group>"; };
+		A8D4088A0E37388E1B67D5B7 /* SidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SidebarView.swift; sourceTree = "<group>"; };
+		AD9F9DBAB5B5805D2FC3FE23 /* SettingsRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsRepository.swift; sourceTree = "<group>"; };
+		AFEDD407FB7C56E3FDA5E8D0 /* ExamAnswer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExamAnswer.swift; sourceTree = "<group>"; };
+		B0E962B1090A88087AEE0610 /* Tag.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tag.swift; sourceTree = "<group>"; };
+		B5EF55C4C3F74CFE7B75635B /* QBankTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = QBankTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B649243E43A555ECD16E4451 /* QuestionCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionCardView.swift; sourceTree = "<group>"; };
+		BC65CBFDDC2A15DFAF715E7B /* Card.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Card.swift; sourceTree = "<group>"; };
+		BCCC13F231A334F5E0905711 /* RichContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RichContentView.swift; sourceTree = "<group>"; };
+		BE13EEF6F108715CE54705F4 /* CourseClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourseClass.swift; sourceTree = "<group>"; };
+		C9FCA0DA59D6793188E21189 /* CramSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CramSessionView.swift; sourceTree = "<group>"; };
+		CCDA7CD2E6AE5EAEE2D96B54 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		CD13B837D9DB3D0448290B59 /* AnalyticsRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyticsRepository.swift; sourceTree = "<group>"; };
+		D2DF855D49077DB4F56372BD /* HealthBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthBar.swift; sourceTree = "<group>"; };
+		D8460569336D3E58AA812559 /* DesignTokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignTokens.swift; sourceTree = "<group>"; };
+		E3F007BE9E6CD0CF15B5DCF3 /* AppDatabase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDatabase.swift; sourceTree = "<group>"; };
+		E54E0A1509F26C9A3AA9C45B /* ConfirmSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfirmSheet.swift; sourceTree = "<group>"; };
+		E5F024B1FA340BE2C2117D95 /* QBCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QBCard.swift; sourceTree = "<group>"; };
+		E7E8E4963D6EF54E9D65A639 /* QuestionRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionRepository.swift; sourceTree = "<group>"; };
+		E9666B20ADDBC2DC16717E7C /* CramRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CramRepository.swift; sourceTree = "<group>"; };
+		EA3080846D06F7DF2E4E8DF3 /* SkeletonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkeletonView.swift; sourceTree = "<group>"; };
+		EC5A19E01DC389159FEAA5CD /* EditQuestionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditQuestionView.swift; sourceTree = "<group>"; };
+		F34BFA8BD0AD25BBAC2E437F /* ExamSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExamSession.swift; sourceTree = "<group>"; };
+		F832A448E299F7A73F011CA0 /* ExamRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExamRepository.swift; sourceTree = "<group>"; };
+		F9F55841867A9666CB5A77AC /* FSRSService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FSRSService.swift; sourceTree = "<group>"; };
+		FAAE500050ADD7ACA0F73E6F /* FormulaSheetPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormulaSheetPanel.swift; sourceTree = "<group>"; };
+		FBE531DC83282B9278B23ED0 /* TagChip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TagChip.swift; sourceTree = "<group>"; };
+		FD989FA61F9609A22A6E9038 /* AddQuestionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddQuestionView.swift; sourceTree = "<group>"; };
+		FEADC624B2A1AD7366DD8AC2 /* ExamResultsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExamResultsView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6C31E83DADE24CC9D748D636 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				962783B193F740CC786994EF /* GRDB in Frameworks */,
+				E0DA727F844CFEB5E982E7C2 /* LaTeXSwiftUI in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EF0AFBB767397A4A6BE69034 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				39F0435F91E3B08EFC5B6365 /* GRDB in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		03D8AA37A0268C1CDC043F55 /* AddQuestion */ = {
+			isa = PBXGroup;
+			children = (
+				FD989FA61F9609A22A6E9038 /* AddQuestionView.swift */,
+			);
+			path = AddQuestion;
+			sourceTree = "<group>";
+		};
+		053BD74767CCE00C35F41D8C /* QBankTests */ = {
+			isa = PBXGroup;
+			children = (
+				86005896053C989B5C1DC827 /* FSRSServiceTests.swift */,
+				A84CCB992260FB42E1B12CAA /* RepositoryTests.swift */,
+			);
+			path = QBankTests;
+			sourceTree = "<group>";
+		};
+		13ED02950DFB0734C94F3C92 /* Database */ = {
+			isa = PBXGroup;
+			children = (
+				CD13B837D9DB3D0448290B59 /* AnalyticsRepository.swift */,
+				E3F007BE9E6CD0CF15B5DCF3 /* AppDatabase.swift */,
+				619D5934BD6D728A81CA0375 /* ClassRepository.swift */,
+				E9666B20ADDBC2DC16717E7C /* CramRepository.swift */,
+				A67D686306CE4B7715A34C3C /* DeckRepository.swift */,
+				F832A448E299F7A73F011CA0 /* ExamRepository.swift */,
+				1242AF82727ED2B6FECB074C /* FormulaSheetRepository.swift */,
+				E7E8E4963D6EF54E9D65A639 /* QuestionRepository.swift */,
+				AD9F9DBAB5B5805D2FC3FE23 /* SettingsRepository.swift */,
+				253710DA4A6360F7D8FE34FA /* StudyRepository.swift */,
+			);
+			path = Database;
+			sourceTree = "<group>";
+		};
+		278D220CB53E67C12DC18FFC /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				27FD01D14368428EB7BDBC4C /* ClassHealthView.swift */,
+				002ABBE5B9D14EA1A0EC938D /* HomeView.swift */,
+				952B50A3544EEB094FD60DC0 /* StudyHeatmapView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		2C9116B72A8E69AEF38A4AE0 /* Study */ = {
+			isa = PBXGroup;
+			children = (
+				62D892588CABFB3DA6890C34 /* StudySessionView.swift */,
+				9E31D27ACF3F9DA69953247F /* StudyView.swift */,
+			);
+			path = Study;
+			sourceTree = "<group>";
+		};
+		2DFC551567A1799D8B72615B /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A2C65FC4635C84A1B36895BA /* ContentView.swift */,
+				03D8AA37A0268C1CDC043F55 /* AddQuestion */,
+				9E7EEF833F85679FB1CD23CF /* Cram */,
+				A133E7FA6443C0E3DBC3731E /* DeckManager */,
+				77E1D9445CC07E2ACCF639F2 /* EditQuestion */,
+				94BE4BEF1BE2D0F3DE972663 /* Exam */,
+				278D220CB53E67C12DC18FFC /* Home */,
+				CEF069A156D62637DD6EDAF5 /* Import */,
+				DF0D02EE1D8B0B066147CA19 /* Settings */,
+				78539FE34FF9D3CCD2F72FEC /* Sidebar */,
+				2C9116B72A8E69AEF38A4AE0 /* Study */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		3F47A5C809DB6E5CC1B3FC7B /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				F9F55841867A9666CB5A77AC /* FSRSService.swift */,
+				07D9C4CA6CAFE40A92879D48 /* ImageStorageService.swift */,
+				4414F86D0233B57D642216A4 /* NotificationService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		5ABB160D2B2650C10722CD0B /* QBank */ = {
+			isa = PBXGroup;
+			children = (
+				7C4FBC23115EFAF1868A14F9 /* AppState.swift */,
+				CCDA7CD2E6AE5EAEE2D96B54 /* Assets.xcassets */,
+				7E398A7190A766DFD7A63AE4 /* Info.plist */,
+				1F910D3E8DBD921447801290 /* QBank.entitlements */,
+				230AFEC9B9D325CBACE69A0F /* QBankApp.swift */,
+				C42DFFA92744030D4D9624B2 /* Components */,
+				13ED02950DFB0734C94F3C92 /* Database */,
+				6560B529664F045C7696ED2A /* Design */,
+				C4C7BDC7F86D6907536CE9E2 /* Models */,
+				C03AC093D7FBD97B582023AB /* Resources */,
+				3F47A5C809DB6E5CC1B3FC7B /* Services */,
+				2DFC551567A1799D8B72615B /* Views */,
+			);
+			path = QBank;
+			sourceTree = "<group>";
+		};
+		6560B529664F045C7696ED2A /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				D8460569336D3E58AA812559 /* DesignTokens.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		77E1D9445CC07E2ACCF639F2 /* EditQuestion */ = {
+			isa = PBXGroup;
+			children = (
+				EC5A19E01DC389159FEAA5CD /* EditQuestionView.swift */,
+			);
+			path = EditQuestion;
+			sourceTree = "<group>";
+		};
+		78539FE34FF9D3CCD2F72FEC /* Sidebar */ = {
+			isa = PBXGroup;
+			children = (
+				A8D4088A0E37388E1B67D5B7 /* SidebarView.swift */,
+			);
+			path = Sidebar;
+			sourceTree = "<group>";
+		};
+		94BE4BEF1BE2D0F3DE972663 /* Exam */ = {
+			isa = PBXGroup;
+			children = (
+				4D1DE312486AEAB74FFBB4BE /* ExamBuilderView.swift */,
+				03A295434C469310EC6C8099 /* ExamHistoryView.swift */,
+				FEADC624B2A1AD7366DD8AC2 /* ExamResultsView.swift */,
+				3F792799133560F7CFB2D0F2 /* ExamSessionView.swift */,
+			);
+			path = Exam;
+			sourceTree = "<group>";
+		};
+		97A44A05AB5F6FA32BA70526 = {
+			isa = PBXGroup;
+			children = (
+				5ABB160D2B2650C10722CD0B /* QBank */,
+				053BD74767CCE00C35F41D8C /* QBankTests */,
+				B164C37786592D61739FC4C4 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9E7EEF833F85679FB1CD23CF /* Cram */ = {
+			isa = PBXGroup;
+			children = (
+				C9FCA0DA59D6793188E21189 /* CramSessionView.swift */,
+				903F0CAEC52FF03FC5FCAB08 /* CramView.swift */,
+			);
+			path = Cram;
+			sourceTree = "<group>";
+		};
+		9EC4242AD6FE60D4BA4ECC44 /* fonts */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = fonts;
+			sourceTree = "<group>";
+		};
+		A133E7FA6443C0E3DBC3731E /* DeckManager */ = {
+			isa = PBXGroup;
+			children = (
+				42F618C7EA22B37E883EE986 /* DeckManagerView.swift */,
+			);
+			path = DeckManager;
+			sourceTree = "<group>";
+		};
+		B164C37786592D61739FC4C4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				70769F9CE485DBC58B475B89 /* QBank.app */,
+				B5EF55C4C3F74CFE7B75635B /* QBankTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C03AC093D7FBD97B582023AB /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				9EC4242AD6FE60D4BA4ECC44 /* fonts */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		C42DFFA92744030D4D9624B2 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				E54E0A1509F26C9A3AA9C45B /* ConfirmSheet.swift */,
+				1896EA213297F1DBBD202934 /* EmptyStateView.swift */,
+				FAAE500050ADD7ACA0F73E6F /* FormulaSheetPanel.swift */,
+				D2DF855D49077DB4F56372BD /* HealthBar.swift */,
+				13EC32E3A83B82B6E4C57F30 /* QBButton.swift */,
+				E5F024B1FA340BE2C2117D95 /* QBCard.swift */,
+				B649243E43A555ECD16E4451 /* QuestionCardView.swift */,
+				634F73C78FF1228576DE8277 /* RatingButton.swift */,
+				BCCC13F231A334F5E0905711 /* RichContentView.swift */,
+				19A582E956DC0E00DE318EBE /* RichTextEditor.swift */,
+				EA3080846D06F7DF2E4E8DF3 /* SkeletonView.swift */,
+				FBE531DC83282B9278B23ED0 /* TagChip.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		C4C7BDC7F86D6907536CE9E2 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				1FAE17431F59F52CBAFD8E14 /* AppSettings.swift */,
+				BC65CBFDDC2A15DFAF715E7B /* Card.swift */,
+				BE13EEF6F108715CE54705F4 /* CourseClass.swift */,
+				8173BD97894B6934BA0E703B /* Deck.swift */,
+				AFEDD407FB7C56E3FDA5E8D0 /* ExamAnswer.swift */,
+				F34BFA8BD0AD25BBAC2E437F /* ExamSession.swift */,
+				3963CD01087DF8B74285B422 /* FormulaSheet.swift */,
+				86582A0BEEA45BE719267FEB /* PracticeLog.swift */,
+				400C00E38981C91B67127115 /* Question.swift */,
+				1E92E15CD370F271B765BEC0 /* ReviewLog.swift */,
+				B0E962B1090A88087AEE0610 /* Tag.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		CEF069A156D62637DD6EDAF5 /* Import */ = {
+			isa = PBXGroup;
+			children = (
+				9265802B9D19BB061E634EE8 /* ImportView.swift */,
+			);
+			path = Import;
+			sourceTree = "<group>";
+		};
+		DF0D02EE1D8B0B066147CA19 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				0573CA2A25E774718B99F14A /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		253878E58D3F798EF87B7578 /* QBank */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 36CE4CCEDA090C0E54A70B5B /* Build configuration list for PBXNativeTarget "QBank" */;
+			buildPhases = (
+				099AEFF8DDF3B851E528D88B /* Sources */,
+				BD7CE272A382D5FD9F91E01B /* Resources */,
+				6C31E83DADE24CC9D748D636 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = QBank;
+			packageProductDependencies = (
+				BC9888F083A77BD8520A1FFE /* GRDB */,
+				02AE884AADF287E3F50AEC1F /* LaTeXSwiftUI */,
+			);
+			productName = QBank;
+			productReference = 70769F9CE485DBC58B475B89 /* QBank.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E2C9CC8559726D270A42E0FB /* QBankTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A16A623C90FD7D2661C1DCA3 /* Build configuration list for PBXNativeTarget "QBankTests" */;
+			buildPhases = (
+				7BA00A3BF697771297EC454D /* Sources */,
+				EF0AFBB767397A4A6BE69034 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BF3989D79A2DB0E8084316E5 /* PBXTargetDependency */,
+			);
+			name = QBankTests;
+			packageProductDependencies = (
+				84408017B8EE2DB3446603F4 /* GRDB */,
+			);
+			productName = QBankTests;
+			productReference = B5EF55C4C3F74CFE7B75635B /* QBankTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A52EF13D24FC98614CDA1340 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = 46394285F82BD3C96B8876FA /* Build configuration list for PBXProject "QBank" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 97A44A05AB5F6FA32BA70526;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				7C7332291E70305D462B4839 /* XCRemoteSwiftPackageReference "GRDB.swift" */,
+				309C065BBED36771C9C4DDCC /* XCRemoteSwiftPackageReference "LaTeXSwiftUI" */,
+			);
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				253878E58D3F798EF87B7578 /* QBank */,
+				E2C9CC8559726D270A42E0FB /* QBankTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BD7CE272A382D5FD9F91E01B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1BE0F02D58BE5DD4F73F887E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		099AEFF8DDF3B851E528D88B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0156CCEA65BBF4D34B1B6531 /* AddQuestionView.swift in Sources */,
+				4B1751A8F1127ED3DEA97E9C /* AnalyticsRepository.swift in Sources */,
+				DE611DD41BF920245E559E81 /* AppDatabase.swift in Sources */,
+				59FC8D308C9B25DFC7B2EC1F /* AppSettings.swift in Sources */,
+				5D858D88DDB6A171183D3521 /* AppState.swift in Sources */,
+				3E169515AFF155C4C94CDAF7 /* Card.swift in Sources */,
+				12342A3D129ADA40B17E4A9C /* ClassHealthView.swift in Sources */,
+				68A4CF28906858D3C6A6C878 /* ClassRepository.swift in Sources */,
+				F6492F938D7F4F10B2E9FAD0 /* ConfirmSheet.swift in Sources */,
+				E90746B5E171B14C1124E394 /* ContentView.swift in Sources */,
+				5A3577B1F86EE3FF46CB97B3 /* CourseClass.swift in Sources */,
+				C04D6ADFBA57A68D8BCDDC99 /* CramRepository.swift in Sources */,
+				BECD640149A7E15C7DE4DC36 /* CramSessionView.swift in Sources */,
+				2C1F694D6AF93A748CBE5420 /* CramView.swift in Sources */,
+				A69D0C6FE7DAA6B696C8543A /* Deck.swift in Sources */,
+				59FD259B07B1ED88DE0F0134 /* DeckManagerView.swift in Sources */,
+				99FC91A909DC05789F0DC3AD /* DeckRepository.swift in Sources */,
+				93D5D4BC57CE9E2CFA4E4FBA /* DesignTokens.swift in Sources */,
+				4AF019725E48E6C97FB7D409 /* EditQuestionView.swift in Sources */,
+				AFC6EB73431FD3A6FBF06DC5 /* EmptyStateView.swift in Sources */,
+				CC0C8094D3BF1FBDB0CCB8C0 /* ExamAnswer.swift in Sources */,
+				D55E6063F905BE9A873F113A /* ExamBuilderView.swift in Sources */,
+				5824BC62FA58AC3AE4F66ADC /* ExamHistoryView.swift in Sources */,
+				3587279AA4916FF9E08698A8 /* ExamRepository.swift in Sources */,
+				EC6047EFF21446B3F239EEFC /* ExamResultsView.swift in Sources */,
+				AAF94C06E2A48D7CF82F7FE3 /* ExamSession.swift in Sources */,
+				2B576CD55C80D22D221982C1 /* ExamSessionView.swift in Sources */,
+				9E6E3BD838A02C1C79D655F3 /* FSRSService.swift in Sources */,
+				9525EFA7D18DB269597A19E5 /* FormulaSheet.swift in Sources */,
+				7AD000B77646715032DD2E59 /* FormulaSheetPanel.swift in Sources */,
+				ACC64B465F729B46B86C6460 /* FormulaSheetRepository.swift in Sources */,
+				EA79F0AB6EF0F409533C2A0F /* HealthBar.swift in Sources */,
+				A10B0F0AE5DF77DA34D0649A /* HomeView.swift in Sources */,
+				D5FD7B3DBD9362D0DF714F2F /* ImageStorageService.swift in Sources */,
+				4AC053206053FDF2F3CC1428 /* ImportView.swift in Sources */,
+				1CC5D9F9B3595DF86FB5AB22 /* NotificationService.swift in Sources */,
+				680ACA1995CCB6B7F4401BCE /* PracticeLog.swift in Sources */,
+				6BD96CC0E2D2DB7ABB8C0A9B /* QBButton.swift in Sources */,
+				56A8DD4C95942C8405BCFB13 /* QBCard.swift in Sources */,
+				CF54A21345A6FED1B7A4D70D /* QBankApp.swift in Sources */,
+				E90D44436A5B3303CE2EDABB /* Question.swift in Sources */,
+				54431B2C3D62E1A85A6071E3 /* QuestionCardView.swift in Sources */,
+				3E7097C90A7788AE680E1DC5 /* QuestionRepository.swift in Sources */,
+				A545A3C116871355CA7FD8B7 /* RatingButton.swift in Sources */,
+				027330545EA2A815A45E881D /* ReviewLog.swift in Sources */,
+				8890D120C4A5984D0B2EDD8A /* RichContentView.swift in Sources */,
+				5B6E8D8F4674F485DD050A09 /* RichTextEditor.swift in Sources */,
+				4A95F9F5C87E6662098C3645 /* SettingsRepository.swift in Sources */,
+				86B267C765BD64867CB4684E /* SettingsView.swift in Sources */,
+				A556EB85863629C181454631 /* SidebarView.swift in Sources */,
+				E75606520387B529C012B8C5 /* SkeletonView.swift in Sources */,
+				C876EDA512F4CEBB17EBF6B1 /* StudyHeatmapView.swift in Sources */,
+				456E90A5EC7D5B6890A20E9D /* StudyRepository.swift in Sources */,
+				A5DB3AFF2D9D9471F87382B7 /* StudySessionView.swift in Sources */,
+				2ED47845C0DBD0384458A823 /* StudyView.swift in Sources */,
+				428FFF941861122337A2D0B5 /* Tag.swift in Sources */,
+				C6142D8D21B53274CD4300E8 /* TagChip.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7BA00A3BF697771297EC454D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A05D567AF27A7ABE49C8E0E /* FSRSServiceTests.swift in Sources */,
+				9CB28A11CE69859C07F219D0 /* RepositoryTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		BF3989D79A2DB0E8084316E5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 253878E58D3F798EF87B7578 /* QBank */;
+			targetProxy = A908692E3AF1A625D06CAA52 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		219598A71B26D3C41EB46C70 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		33B7A51E3F3AFD516F2F59FA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sahmed.QBankTests;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/QBank.app/Contents/MacOS/QBank";
+			};
+			name = Debug;
+		};
+		69C3A42CC3C0DF01BE294FFE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sahmed.QBankTests;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/QBank.app/Contents/MacOS/QBank";
+			};
+			name = Release;
+		};
+		9405B0BF8EBB69BF1351374C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = QBank/QBank.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = QBank/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sahmed.qbank;
+				PRODUCT_NAME = QBank;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		9FCC0EB7AB89A9405CA592A7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = QBank/QBank.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = QBank/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sahmed.qbank;
+				PRODUCT_NAME = QBank;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		BF8F6356D618D454C111EC0E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		36CE4CCEDA090C0E54A70B5B /* Build configuration list for PBXNativeTarget "QBank" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9405B0BF8EBB69BF1351374C /* Debug */,
+				9FCC0EB7AB89A9405CA592A7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		46394285F82BD3C96B8876FA /* Build configuration list for PBXProject "QBank" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BF8F6356D618D454C111EC0E /* Debug */,
+				219598A71B26D3C41EB46C70 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A16A623C90FD7D2661C1DCA3 /* Build configuration list for PBXNativeTarget "QBankTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				33B7A51E3F3AFD516F2F59FA /* Debug */,
+				69C3A42CC3C0DF01BE294FFE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		309C065BBED36771C9C4DDCC /* XCRemoteSwiftPackageReference "LaTeXSwiftUI" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/colinc86/LaTeXSwiftUI.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.3.0;
+			};
+		};
+		7C7332291E70305D462B4839 /* XCRemoteSwiftPackageReference "GRDB.swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/groue/GRDB.swift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 7.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		02AE884AADF287E3F50AEC1F /* LaTeXSwiftUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 309C065BBED36771C9C4DDCC /* XCRemoteSwiftPackageReference "LaTeXSwiftUI" */;
+			productName = LaTeXSwiftUI;
+		};
+		84408017B8EE2DB3446603F4 /* GRDB */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7C7332291E70305D462B4839 /* XCRemoteSwiftPackageReference "GRDB.swift" */;
+			productName = GRDB;
+		};
+		BC9888F083A77BD8520A1FFE /* GRDB */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7C7332291E70305D462B4839 /* XCRemoteSwiftPackageReference "GRDB.swift" */;
+			productName = GRDB;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A52EF13D24FC98614CDA1340 /* Project object */;
+}
