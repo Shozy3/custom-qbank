@@ -50,13 +50,22 @@ struct SettingsRepository {
         try set(key: "dailyReminderEnabled", value: enabled ? "true" : "false")
     }
 
+    var autoSuggestRatingEnabled: Bool {
+        get { (try? get(key: "autoSuggestRatingEnabled")).map { $0 == "true" } ?? true }
+    }
+
+    func setAutoSuggestRatingEnabled(_ enabled: Bool) throws {
+        try set(key: "autoSuggestRatingEnabled", value: enabled ? "true" : "false")
+    }
+
     /// Load full AppSettings struct
     func loadSettings() -> AppSettings {
         AppSettings(
             defaultDeckId: defaultDeckId,
             dailyReminderEnabled: dailyReminderEnabled,
             reminderHour: (try? get(key: "reminderHour")).flatMap { Int($0) } ?? 9,
-            reminderMinute: (try? get(key: "reminderMinute")).flatMap { Int($0) } ?? 0
+            reminderMinute: (try? get(key: "reminderMinute")).flatMap { Int($0) } ?? 0,
+            autoSuggestRatingEnabled: autoSuggestRatingEnabled
         )
     }
 
@@ -70,5 +79,6 @@ struct SettingsRepository {
         try set(key: "dailyReminderEnabled", value: settings.dailyReminderEnabled ? "true" : "false")
         try set(key: "reminderHour", value: String(settings.reminderHour))
         try set(key: "reminderMinute", value: String(settings.reminderMinute))
+        try set(key: "autoSuggestRatingEnabled", value: settings.autoSuggestRatingEnabled ? "true" : "false")
     }
 }
