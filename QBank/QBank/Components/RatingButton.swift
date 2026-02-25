@@ -5,12 +5,29 @@ import SwiftUI
 /// FSRS rating button row: Again / Hard / Good / Easy.
 /// Full-width 4-column grid with animated bounce on tap.
 struct RatingButtonRow: View {
+    let intervalPreviews: [(FSRSRating, String)]
+    let suggestedRating: FSRSRating?
     let onRate: (FSRSRating) -> Void
+
+    init(
+        intervalPreviews: [(FSRSRating, String)] = [],
+        suggestedRating: FSRSRating? = nil,
+        onRate: @escaping (FSRSRating) -> Void
+    ) {
+        self.intervalPreviews = intervalPreviews
+        self.suggestedRating = suggestedRating
+        self.onRate = onRate
+    }
 
     var body: some View {
         HStack(spacing: QB.Spacing.sm) {
             ForEach(FSRSRating.allCases, id: \.rawValue) { rating in
-                RatingButton(rating: rating) { onRate(rating) }
+                let interval = intervalPreviews.first(where: { $0.0 == rating })?.1
+                RatingButton(
+                    rating: rating,
+                    intervalText: interval,
+                    isSuggested: suggestedRating == rating
+                ) { onRate(rating) }
             }
         }
     }
@@ -21,6 +38,8 @@ struct RatingButtonRow: View {
 /// Individual FSRS rating button — tall card with icon, label, subtle gradient.
 struct RatingButton: View {
     let rating: FSRSRating
+    var intervalText: String? = nil
+    var isSuggested: Bool = false
     let action: () -> Void
 
     @State private var isHovered = false
@@ -46,19 +65,25 @@ struct RatingButton: View {
                 Text(rating.name)
                     .font(.system(size: 12, weight: .bold, design: .rounded))
                     .foregroundColor(ratingColor)
-                Text(ratingSubtitle)
-                    .font(.system(size: 10, weight: .regular))
-                    .foregroundColor(QB.Colors.textSecondary)
+                if let interval = intervalText, !interval.isEmpty {
+                    Text(interval)
+                        .font(.system(size: 11, weight: .semibold, design: .rounded))
+                        .foregroundColor(ratingColor.opacity(0.8))
+                } else {
+                    Text(ratingSubtitle)
+                        .font(.system(size: 10, weight: .regular))
+                        .foregroundColor(QB.Colors.textSecondary)
+                }
             }
             .frame(maxWidth: .infinity)
             .padding(.vertical, QB.Spacing.lg)
             .background(
                 RoundedRectangle(cornerRadius: QB.Radius.card, style: .continuous)
-                    .fill(ratingColor.opacity(isHovered ? 0.10 : 0.06))
+                    .fill(ratingColor.opacity(isHovered ? 0.10 : (isSuggested ? 0.12 : 0.06)))
             )
             .overlay(
                 RoundedRectangle(cornerRadius: QB.Radius.card, style: .continuous)
-                    .strokeBorder(ratingColor.opacity(isHovered ? 0.35 : 0.18), lineWidth: 1)
+                    .strokeBorder(ratingColor.opacity(isHovered ? 0.35 : (isSuggested ? 0.5 : 0.18)), lineWidth: isSuggested ? 2 : 1)
             )
         }
         .buttonStyle(.plain)

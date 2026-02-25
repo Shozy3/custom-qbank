@@ -131,6 +131,47 @@ struct StudyRepository {
         }
     }
 
+    /// Fetch due cards for a specific deck, joined with their questions.
+    func fetchDueCards(deckId: Int64) throws -> [StudyCard] {
+        try database.dbWriter.read { db in
+            let rows = try Row.fetchAll(db, sql: """
+                SELECT cards.*, questions.*
+                FROM cards
+                JOIN questions ON questions.id = cards.question_id
+                WHERE cards.due_at <= datetime('now')
+                AND questions.deck_id = ?
+                AND questions.is_omitted = 0
+                ORDER BY cards.due_at ASC
+            """, arguments: [deckId])
+            return try rows.map { row in
+                let card = try Card(row: row.scopes["cards"] ?? row)
+                let question = try Question(row: row.scopes["questions"] ?? row)
+                return StudyCard(card: card, question: question)
+            }
+        }
+    }
+
+    /// Fetch due cards for all chapters within a specific class, joined with their questions.
+    func fetchDueCards(classId: Int64) throws -> [StudyCard] {
+        try database.dbWriter.read { db in
+            let rows = try Row.fetchAll(db, sql: """
+                SELECT cards.*, questions.*
+                FROM cards
+                JOIN questions ON questions.id = cards.question_id
+                JOIN decks ON decks.id = questions.deck_id
+                WHERE cards.due_at <= datetime('now')
+                AND decks.class_id = ?
+                AND questions.is_omitted = 0
+                ORDER BY cards.due_at ASC
+            """, arguments: [classId])
+            return try rows.map { row in
+                let card = try Card(row: row.scopes["cards"] ?? row)
+                let question = try Question(row: row.scopes["questions"] ?? row)
+                return StudyCard(card: card, question: question)
+            }
+        }
+    }
+
     /// Save a review: update the card and insert a review log, in one transaction.
     func saveReview(card: Card, outcome: String) throws {
         guard let cardId = card.id else {
